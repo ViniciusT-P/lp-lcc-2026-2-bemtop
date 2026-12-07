@@ -54,7 +54,6 @@ public class Menu {
                     salvarDados();
                     break;
                 case 0:
-                    // Req. 4: salva ao sair
                     salvarDados();
                     System.out.println("Ate logo!");
                     break;
@@ -90,7 +89,6 @@ public class Menu {
             petshop.cadastrar(new Cachorro(codigo, nome, dono, idade, porte));
             System.out.println("Cachorro cadastrado com sucesso!");
         } catch (PetshopException e) {
-            // Req. 3: tratamento da excecao (codigo repetido)
             System.out.println("Erro: " + e.getMessage());
         }
     }
@@ -163,7 +161,6 @@ public class Menu {
         }
     }
 
-    // ---------------- leitura segura do teclado ----------------
 
 
     private String lerTexto(String mensagem) {
