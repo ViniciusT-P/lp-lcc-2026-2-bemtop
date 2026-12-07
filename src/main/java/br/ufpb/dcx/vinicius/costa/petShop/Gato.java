@@ -24,11 +24,13 @@ public class Gato extends Pet {
 
     public String getDadoEspecifico() {
 
-        return String.valueOf(castrado);
+        return this.castrado;
     }
 
 
     public String getDescricaoEspecifica() {
-        return castrado ? "Castrado" : "Nao castrado";
+        if (castrado)
+            return "Castrado";
+        return "Nao castrado";
     }
 }

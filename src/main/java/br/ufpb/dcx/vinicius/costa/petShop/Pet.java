@@ -11,7 +11,7 @@ public abstract class Pet {
     private int idade;
 
     public Pet(String codigo, String nome, String dono, int idade) {
-        // padroniza o codigo (sem espacos e em maiusculas) para a comparacao funcionar bem
+
         this.codigo = codigo.trim().toUpperCase();
         this.nome = nome;
         this.dono = dono;
