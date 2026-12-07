@@ -50,7 +50,7 @@ public abstract class Pet {
     public abstract String getTipo();
 
 
-    public abstract boolean getDadoEspecifico();
+    public abstract String getDadoEspecifico();
 
 
     public String getDescricaoEspecifica() {
