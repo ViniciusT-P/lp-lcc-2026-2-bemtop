@@ -165,7 +165,7 @@ public class Menu {
 
     private String lerTexto(String mensagem) {
         System.out.print(mensagem);
-        if (!scanner.hasNextLine()) { // entrada acabou (ex.: Ctrl+D): encerra com seguranca
+        if (!scanner.hasNextLine()) {
             System.out.println();
             System.exit(0);
         }
