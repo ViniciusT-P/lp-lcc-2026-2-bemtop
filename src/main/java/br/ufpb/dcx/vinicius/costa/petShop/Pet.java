@@ -2,13 +2,7 @@ package br.ufpb.dcx.vinicius.costa.petShop;
 import java.util.Objects;
 
 
-/**
- * Classe abstrata que representa um animal do petshop (Req. 6 - heranca).
- * Cachorro e Gato herdam desta classe.
- *
- * Req. 1: hashCode e equals foram gerados usando como criterio de comparacao
- * apenas o CODIGO do pet (dois pets com o mesmo codigo sao o "mesmo" pet).
- */
+
 public abstract class Pet {
 
     private String codigo;
@@ -52,23 +46,23 @@ public abstract class Pet {
         this.idade = idade;
     }
 
-    /** Cada subclasse informa seu tipo (CACHORRO ou GATO). */
+
     public abstract String getTipo();
 
-    /** Cada subclasse informa seu dado especifico (porte, castrado...), como texto. */
+
     public abstract String getDadoEspecifico();
 
-    /** Texto amigavel para mostrar na tela. Por padrao e igual ao dado do arquivo; Gato sobrescreve. */
+
     public String getDescricaoEspecifica() {
         return getDadoEspecifico();
     }
 
-    /** Monta a linha que sera gravada no arquivo texto, separada por ponto e virgula. */
+
     public String toLinhaArquivo() {
         return getTipo() + ";" + codigo + ";" + nome + ";" + dono + ";" + idade + ";" + getDadoEspecifico();
     }
 
-    // ---------- Req. 1: gerados pela IDE (Source > Generate hashCode() and equals()) ----------
+
 
     @Override
     public int hashCode() {

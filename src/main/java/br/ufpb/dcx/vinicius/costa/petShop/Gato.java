@@ -23,7 +23,7 @@ public class Gato extends Pet {
 
     @Override
     public String getDadoEspecifico() {
-        // gravado como "true" ou "false" no arquivo
+
         return String.valueOf(castrado);
     }
 

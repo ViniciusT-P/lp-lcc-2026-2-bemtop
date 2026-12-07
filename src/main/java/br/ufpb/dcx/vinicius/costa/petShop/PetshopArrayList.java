@@ -24,10 +24,7 @@ public class PetshopArrayList implements PetshopOperacoes {
     // Operacoes do sistema (cadastro, pesquisa, remocao)
     // ------------------------------------------------------------------
 
-    /**
-     * Cadastro com excecao: se ja existe um pet com o mesmo codigo, lanca PetshopException.
-     * O contains() usa o equals() da classe Pet (que compara pelo codigo) - Req. 1 em acao.
-     */
+
     @Override
     public void cadastrar(Pet pet) throws PetshopException {
         if (pets.contains(pet)) {
@@ -72,11 +69,7 @@ public class PetshopArrayList implements PetshopOperacoes {
         return new ArrayList<>(pets);
     }
 
-    // ------------------------------------------------------------------
-    // Req. 4: persistencia em arquivo texto
-    // ------------------------------------------------------------------
 
-    /** Grava todos os pets no arquivo, uma linha por pet (sobrescreve o arquivo anterior). */
     @Override
     public void salvar() throws IOException {
         try (BufferedWriter bw = new BufferedWriter(
@@ -88,12 +81,7 @@ public class PetshopArrayList implements PetshopOperacoes {
         }
     }
 
-    /**
-     * Le o arquivo linha por linha e recria os objetos.
-     * Se o arquivo ainda nao existe (primeira execucao), simplesmente nao carrega nada.
-     * Linhas em branco, mal formatadas ou duplicadas sao ignoradas (assim o arquivo pode
-     * ser editado a mao sem derrubar o programa).
-     */
+
     @Override
     public void carregar() throws IOException {
         File arquivo = new File(nomeArquivo);
@@ -118,7 +106,6 @@ public class PetshopArrayList implements PetshopOperacoes {
         }
     }
 
-    /** Transforma uma linha do arquivo em um objeto Cachorro ou Gato. */
     private Pet criarPetDaLinha(String linha) {
         String[] campos = linha.split(";");
         if (campos.length != 6) {

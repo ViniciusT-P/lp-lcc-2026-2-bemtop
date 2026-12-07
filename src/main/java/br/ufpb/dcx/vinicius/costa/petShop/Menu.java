@@ -6,10 +6,7 @@ import java.io.IOException;
 import java.util.List;
 import java.util.Scanner;
 
-/**
- * Req. 5: classe do programa principal, com o menu de texto.
- * Req. 3: aqui a PetshopException e tratada com try/catch.
- */
+
 public class Menu {
 
     private static final String ARQUIVO = "pets.txt";
@@ -22,7 +19,7 @@ public class Menu {
     }
 
     private void executar() {
-        // Req. 4: recupera os dados do arquivo logo no inicio
+
         try {
             petshop.carregar();
             System.out.println("Dados carregados de " + ARQUIVO + ".");
@@ -80,7 +77,7 @@ public class Menu {
         System.out.println("0 - Salvar e sair");
     }
 
-    // ---------------- operacoes ----------------
+    // metodos
 
     private void cadastrarCachorro() {
         String codigo = lerTexto("Codigo: ");
@@ -168,7 +165,7 @@ public class Menu {
 
     // ---------------- leitura segura do teclado ----------------
 
-    /** Le um texto. Troca ';' por ',' para nao quebrar o formato do arquivo. */
+
     private String lerTexto(String mensagem) {
         System.out.print(mensagem);
         if (!scanner.hasNextLine()) { // entrada acabou (ex.: Ctrl+D): encerra com seguranca
@@ -178,7 +175,7 @@ public class Menu {
         return scanner.nextLine().trim().replace(";", ",");
     }
 
-    /** Le um inteiro e repete a pergunta enquanto o usuario digitar algo invalido. */
+
     private int lerInteiro(String mensagem) {
         while (true) {
             String texto = lerTexto(mensagem);
