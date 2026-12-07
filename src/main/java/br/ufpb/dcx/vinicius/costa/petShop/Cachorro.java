@@ -16,12 +16,12 @@ public class Cachorro extends Pet {
         this.porte = porte;
     }
 
-    @Override
+
     public String getTipo() {
         return "CACHORRO";
     }
 
-    @Override
+
     public String getDadoEspecifico() {
         return porte;
     }

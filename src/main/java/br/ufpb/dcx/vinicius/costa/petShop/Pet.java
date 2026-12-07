@@ -64,12 +64,12 @@ public abstract class Pet {
 
 
 
-    @Override
+
     public int hashCode() {
         return Objects.hash(codigo);
     }
 
-    @Override
+
     public boolean equals(Object obj) {
         if (this == obj)
             return true;
@@ -81,7 +81,7 @@ public abstract class Pet {
         return Objects.equals(codigo, outro.codigo);
     }
 
-    @Override
+
     public String toString() {
         return "[" + codigo + "] " + getTipo() + " - " + nome + " | Dono: " + dono
                 + " | Idade: " + idade + " ano(s) | " + getDescricaoEspecifica();

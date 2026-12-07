@@ -25,7 +25,7 @@ public class PetshopArrayList implements PetshopOperacoes {
     // ------------------------------------------------------------------
 
 
-    @Override
+
     public void cadastrar(Pet pet) throws PetshopException {
         if (pets.contains(pet)) {
             throw new PetshopException("Ja existe um pet cadastrado com o codigo " + pet.getCodigo() + ".");
@@ -33,7 +33,7 @@ public class PetshopArrayList implements PetshopOperacoes {
         pets.add(pet);
     }
 
-    @Override
+
     public Pet pesquisarPorCodigo(String codigo) throws PetshopException {
         for (Pet p : pets) {
             if (p.getCodigo().equalsIgnoreCase(codigo.trim())) {
@@ -43,7 +43,7 @@ public class PetshopArrayList implements PetshopOperacoes {
         throw new PetshopException("Nenhum pet encontrado com o codigo " + codigo.trim().toUpperCase() + ".");
     }
 
-    @Override
+
     public List<Pet> pesquisarPorNome(String nome) throws PetshopException {
         List<Pet> encontrados = new ArrayList<>();
         for (Pet p : pets) {
@@ -57,20 +57,20 @@ public class PetshopArrayList implements PetshopOperacoes {
         return encontrados;
     }
 
-    @Override
+
     public void remover(String codigo) throws PetshopException {
         Pet p = pesquisarPorCodigo(codigo); // ja lanca excecao se nao existir
         pets.remove(p);
     }
 
-    @Override
+
     public List<Pet> listarTodos() {
         // devolve uma copia para quem chama nao mexer direto na lista interna
         return new ArrayList<>(pets);
     }
 
 
-    @Override
+
     public void salvar() throws IOException {
         try (BufferedWriter bw = new BufferedWriter(
                 new OutputStreamWriter(new FileOutputStream(nomeArquivo), StandardCharsets.UTF_8))) {
@@ -82,7 +82,7 @@ public class PetshopArrayList implements PetshopOperacoes {
     }
 
 
-    @Override
+
     public void carregar() throws IOException {
         File arquivo = new File(nomeArquivo);
         if (!arquivo.exists()) {

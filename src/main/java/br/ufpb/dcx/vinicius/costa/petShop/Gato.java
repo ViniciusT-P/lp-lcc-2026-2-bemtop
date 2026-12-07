@@ -16,18 +16,18 @@ public class Gato extends Pet {
         this.castrado = castrado;
     }
 
-    @Override
+
     public String getTipo() {
         return "GATO";
     }
 
-    @Override
+
     public String getDadoEspecifico() {
 
         return String.valueOf(castrado);
     }
 
-    @Override
+
     public String getDescricaoEspecifica() {
         return castrado ? "Castrado" : "Nao castrado";
     }
