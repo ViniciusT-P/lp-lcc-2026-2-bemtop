@@ -1,0 +1,2 @@
+CACHORRO;GAY;Diego;Josue;23;MEDIO
+GATO;HOMEM;Josue;Vinicius;18;true

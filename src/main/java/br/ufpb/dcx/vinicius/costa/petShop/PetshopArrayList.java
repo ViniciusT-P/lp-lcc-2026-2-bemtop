@@ -20,9 +20,6 @@ public class PetshopArrayList implements PetshopOperacoes {
         this.nomeArquivo = nomeArquivo;
     }
 
-    // ------------------------------------------------------------------
-    // Operacoes do sistema (cadastro, pesquisa, remocao)
-    // ------------------------------------------------------------------
 
 
 
@@ -59,13 +56,13 @@ public class PetshopArrayList implements PetshopOperacoes {
 
 
     public void remover(String codigo) throws PetshopException {
-        Pet p = pesquisarPorCodigo(codigo); // ja lanca excecao se nao existir
+        Pet p = pesquisarPorCodigo(codigo);
         pets.remove(p);
     }
 
 
     public List<Pet> listarTodos() {
-        // devolve uma copia para quem chama nao mexer direto na lista interna
+
         return new ArrayList<>(pets);
     }
 
@@ -98,7 +95,7 @@ public class PetshopArrayList implements PetshopOperacoes {
                 }
                 try {
                     Pet pet = criarPetDaLinha(linha);
-                    cadastrar(pet); // reaproveita a validacao de codigo repetido
+                    cadastrar(pet);
                 } catch (PetshopException | IllegalArgumentException e) {
                     System.out.println("Aviso: linha ignorada no arquivo (" + e.getMessage() + "): " + linha);
                 }
@@ -115,7 +112,7 @@ public class PetshopArrayList implements PetshopOperacoes {
         String codigo = campos[1].trim();
         String nome = campos[2].trim();
         String dono = campos[3].trim();
-        int idade = Integer.parseInt(campos[4].trim()); // NumberFormatException e um IllegalArgumentException
+        int idade = Integer.parseInt(campos[4].trim());
         String extra = campos[5].trim();
 
         if (tipo.equals("CACHORRO")) {
