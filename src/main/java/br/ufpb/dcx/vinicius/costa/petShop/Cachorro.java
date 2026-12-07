@@ -22,7 +22,7 @@ public class Cachorro extends Pet {
     }
 
 
-    public String getDadoEspecifico() {
+    public boolean getDadoEspecifico() {
         return porte;
     }
 }

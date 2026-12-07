@@ -24,7 +24,7 @@ public class Gato extends Pet {
 
     public String getDadoEspecifico() {
 
-        return this.castrado;
+        return String.valueOf(this.castrado);
     }
 
 
